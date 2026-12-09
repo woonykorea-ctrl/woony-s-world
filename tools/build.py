@@ -5,7 +5,7 @@
 import html, os, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BASE = "https://woonykorea-ctrl.github.io/woony-s-world/"
+BASE = "https://woony-science.pages.dev/"
 YEAR = "2026"
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.woonykorea.flatsunpath"   # 비워 두면 '곧 출시'로 표시된다.
 
