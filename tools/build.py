@@ -211,7 +211,10 @@ def build(lang):
 <meta property="og:image" content="{og_img}">
 <meta property="og:locale" content="{"ko_KR" if lang == "ko" else "en_US"}">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{pre}favicon.ico" sizes="48x48">
 <link rel="icon" href="{pre}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{pre}assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{pre}assets/site.css">
 <script src="{pre}assets/site.js"></script>
 <script type="application/ld+json">{ld}</script>
